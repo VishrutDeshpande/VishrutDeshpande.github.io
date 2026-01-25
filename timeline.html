@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Timeline — Vishrut Deshpande</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="/">Vishrut Deshpande</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/projects.html">Projects</a></li>
+        <li><a href="/publications.html">Publications</a></li>
+        <li><a href="/timeline.html">Timeline</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Timeline</h1>
+    <p class="muted">Scroll to see timeline entries animate into view. Data comes from <code>data/timeline.json</code>.</p>
+
+    <div class="timeline-wrap">
+      <div id="timeline" class="timeline"></div>
+      <div id="timeline-progress" class="timeline-progress"><div id="timeline-progress-bar" class="timeline-progress-bar"></div></div>
+    </div>
+
+    <p class="muted small">Edit <code>data/timeline.json</code> to update entries. Each entry supports start/end/title/org/location/description/link.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year4"></span> Vishrut Deshpande</div>
+  </footer>
+  <script src="/script.js"></script>
+</body>
+</html>
