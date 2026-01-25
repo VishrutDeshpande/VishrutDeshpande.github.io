@@ -1,16 +1,20 @@
-{
-  "timeline": [
-    {
-      "date": "2022-01-01",
-      "event": "Started learning programming"
-    },
-    {
-      "date": "2023-01-01",
-      "event": "Created my first website"
-    },
-    {
-      "date": "2023-06-01",
-      "event": "Joined open-source projects"
-    }
-  ]
-}
+[
+  {
+    "start": "2022",
+    "end": "Present",
+    "title": "PhD Candidate, Mechanical Engineering",
+    "org": "Virginia Tech, Blacksburg, VA",
+    "location": "",
+    "description": "Doctoral research: multibody dynamics, FEA, experimental methods (DIC, scanning laser vibrometry).",
+    "link": ""
+  },
+  {
+    "start": "2018",
+    "end": "2022",
+    "title": "M.S. (en route PhD), Mechanical Engineering",
+    "org": "Clemson University, Clemson, SC",
+    "location": "",
+    "description": "Coursework: Composite Mechanics, Optimization, Structural Vibrations, Continuum Mechanics, Elasticity.",
+    "link": ""
+  }
+]
