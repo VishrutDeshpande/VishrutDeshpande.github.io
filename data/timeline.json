@@ -1,0 +1,16 @@
+{
+  "timeline": [
+    {
+      "date": "2022-01-01",
+      "event": "Started learning programming"
+    },
+    {
+      "date": "2023-01-01",
+      "event": "Created my first website"
+    },
+    {
+      "date": "2023-06-01",
+      "event": "Joined open-source projects"
+    }
+  ]
+}
